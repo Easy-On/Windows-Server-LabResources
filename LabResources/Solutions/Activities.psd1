@@ -31,7 +31,7 @@
             ID = 'InstallFS'
             DisplayName = 'Practice: Install roles using Server Manager'
             Script = 'Install-FileServer.ps1'
-            DependsOn = 'AddServerManagerServers'
+            DependsOn = $null
         }
         @{
             ID = 'InstallCAWebEnrollment'
@@ -99,16 +99,13 @@
             ID = 'LocalStorage'
             DisplayName = 'Lab: Manage local storage'
             Script = 'New-Volumes.ps1'
-            DependsOn = @(
-                'EnableRemoteMgmt'
-                'InstallFS'
-            )
+            DependsOn = $null
         }
         @{
             ID = 'FileSharing'
             DisplayName = 'Lab: Manage file sharing'
             Script = 'New-Shares.ps1'
-            DependsOn = 'LocalStorage'
+            DependsOn = 'LocalStorage', 'InstallFS'
         }
         @{
             ID = 'HardenSMB'
