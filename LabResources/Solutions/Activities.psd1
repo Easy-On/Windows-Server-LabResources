@@ -37,7 +37,7 @@
             ID = 'InstallCAWebEnrollment'
             DisplayName = 'Practice: Install roles using Windows Admin Center'
             Script = 'Install-CAWebEnrollment.ps1'
-            DependsOn = 'Add-WACServers.ps1'
+            DependsOn = 'AddWACServers'
         }
         @{
             ID = 'InstallBackup'
