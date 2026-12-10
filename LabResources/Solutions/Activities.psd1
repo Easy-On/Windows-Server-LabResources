@@ -37,7 +37,7 @@
             ID = 'InstallCAWebEnrollment'
             DisplayName = 'Practice: Install roles using Windows Admin Center'
             Script = 'Install-CAWebEnrollment.ps1'
-            DependsOn = 'Add-WACServers.ps1'
+            DependsOn = 'AddWACServers'
         }
         @{
             ID = 'InstallBackup'
@@ -82,7 +82,7 @@
             ID = 'EnableRemoteMgmt'
             DisplayName = 'Lab: Manage servers remotely using Microsoft Management Console'
             Script = 'Enable-ComputerRemoteManagement.ps1'
-            DependsOn = 'CustomMMC', 'AddWACServers'
+            DependsOn = $null
         }
         @{
             ID = 'ADMgmt'
