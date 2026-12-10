@@ -82,7 +82,7 @@
             ID = 'EnableRemoteMgmt'
             DisplayName = 'Lab: Manage servers remotely using Microsoft Management Console'
             Script = 'Enable-ComputerRemoteManagement.ps1'
-            DependsOn = 'CustomMMC', 'AddWACServers'
+            DependsOn = $null
         }
         @{
             ID = 'ADMgmt'
